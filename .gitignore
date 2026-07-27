@@ -1,0 +1,24 @@
+# Compiled object files
+*.o
+
+# Executable files
+*.exe
+*.out
+a.out
+runme
+
+# Build directories
+build/
+bin/
+
+# IDE/editor files
+.vscode/
+.idea/
+
+# macOS files
+.DS_Store
+
+# CMake generated files (if you ever use CMake)
+CMakeFiles/
+CMakeCache.txt
+cmake-build-*/
